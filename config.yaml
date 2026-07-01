@@ -1,0 +1,12 @@
+strategy: weighted
+sticky:
+  type: cookie
+  cookie_name: LBSESSION
+  jwt_claim: sub
+servers:
+  - url: http://localhost:8001
+    weight: 5
+  - url: http://localhost:8002
+    weight: 3
+  - url: http://localhost:8003
+    weight: 1

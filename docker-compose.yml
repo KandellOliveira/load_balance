@@ -1,0 +1,19 @@
+version: '3.8'
+services:
+  server1:
+    image: hashicorp/http-echo:0.2.3
+    command: ["-text=server1", "-listen=:8001"]
+    ports:
+      - "8001:8001"
+
+  server2:
+    image: hashicorp/http-echo:0.2.3
+    command: ["-text=server2", "-listen=:8002"]
+    ports:
+      - "8002:8002"
+
+  server3:
+    image: hashicorp/http-echo:0.2.3
+    command: ["-text=server3", "-listen=:8003"]
+    ports:
+      - "8003:8003"

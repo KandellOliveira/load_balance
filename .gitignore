@@ -1,0 +1,32 @@
+# Binaries for programs and plugins
+/bin/
+lb
+
+# Test binary, coverage
+*.test
+*.out
+
+# Build outputs
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Editor configs and swap files
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Environment files
+.env
+.env.local
+
+# Logs
+*.log
+
+# Docker compose local overrides
+docker-compose.override.yml
+
+# Go workspace
+go.work
